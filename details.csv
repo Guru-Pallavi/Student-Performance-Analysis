@@ -1,0 +1,12 @@
+
+Student_ID,Name,Age,Gender,Department,Python,Mathematics,English,Computer_Science
+101,Arun,20,Male,CSE,85,90,78,92
+102,Priya,19,Female,ECE,78,82,88,80
+103,Rahul,21,Male,CSE,45,55,60,50
+104,Anjali,20,Female,IT,92,95,89,94
+105,Kiran,19,Male,EEE,65,70,72,68
+106,Sneha,21,Female,CSE,88,91,85,90
+107,Vikram,20,Male,IT,35,40,45,38
+108,Divya,19,Female,ECE,75,80,85,78
+109,Manoj,22,Male,EEE,55,60,58,62
+110,Keerthi,20,Female,CSE,96,98,95,97
